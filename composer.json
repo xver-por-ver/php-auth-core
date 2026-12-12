@@ -17,6 +17,7 @@
     "require": {
         "php": "^8.5",
         "symfony/form": "^8.1",
+        "symfony/routing": "^8.2",
         "symfony/security-bundle": "^8.1",
         "symfony/translation": "^8.1",
         "symfony/uid": "^8.1",
