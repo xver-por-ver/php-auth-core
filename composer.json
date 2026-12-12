@@ -15,6 +15,7 @@
         }
     },
     "require": {
+        "ext-filter": "*",
         "php": "^8.5",
         "symfony/form": "^8.1",
         "symfony/routing": "^8.2",
@@ -32,7 +33,7 @@
         "symfony/http-kernel": "^8.1",
         "symfony/runtime": "^8.1",
         "symfony/yaml": "^8.1",
-        "vimeo/psalm": "^6.10"
+        "vimeo/psalm": "^7.36"
     },
     "config": {
         "sort-packages": true,

@@ -13,6 +13,7 @@ use Symfony\Component\Validator\Constraints\NotBlank;
 
 /**
  * @api
+ * @extends AbstractType<array<string, mixed>>
  */
 class RequestRecoverPasswordFormType extends AbstractType
 {

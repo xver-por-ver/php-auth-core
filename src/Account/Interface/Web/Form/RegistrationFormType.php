@@ -19,6 +19,7 @@ use Symfony\Component\Validator\Constraints\NotBlank;
 
 /**
  * @api
+ * @extends AbstractType<array<string, mixed>>
  */
 class RegistrationFormType extends AbstractType
 {
