@@ -840,21 +840,6 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     property_info?: PropertyInfoConfig,
  *     uid?: UidConfig,
  *     framework?: FrameworkConfig,
- *     "when@prod"?: array{
- *         imports?: ImportsConfig,
- *         parameters?: ParametersConfig,
- *         services?: ServicesConfig,
- *         security?: SecurityConfig,
- *         router?: RouterConfig,
- *         cache?: CacheConfig,
- *         validation?: ValidationConfig,
- *         translation?: TranslationConfig,
- *         type_info?: TypeInfoConfig,
- *         property_access?: PropertyAccessConfig,
- *         property_info?: PropertyInfoConfig,
- *         uid?: UidConfig,
- *         framework?: FrameworkConfig,
- *     },
  *     "when@test"?: array{
  *         imports?: ImportsConfig,
  *         parameters?: ParametersConfig,
@@ -959,7 +944,6 @@ namespace Symfony\Component\Routing\Loader\Configurator;
  *     deprecated?: array{package:string, version:string, message?:string},
  * }
  * @psalm-type RoutesConfig = array{
- *     "when@prod"?: array<string, RouteConfig|ImportConfig|AliasConfig>,
  *     "when@test"?: array<string, RouteConfig|ImportConfig|AliasConfig>,
  *     ...<string, RouteConfig|ImportConfig|AliasConfig>
  * }
