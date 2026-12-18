@@ -101,7 +101,7 @@ class Account implements AccountInterface
     private function validRoles(): self
     {
         foreach ($this->roles as $role) {
-            if (!in_array($role, self::AVAILABLE_ROLES)) {
+            if (!in_array($role, self::AVAILABLE_ROLES, true)) {
                 throw new DomainViolationException(
                     new TranslatableMessage(
                         'invalidUserRole',
@@ -113,7 +113,7 @@ class Account implements AccountInterface
             }
         }
         // guarantee every user at least has ROLE_USER
-        if (!in_array('ROLE_USER', $this->roles)) {
+        if (!in_array('ROLE_USER', $this->roles, true)) {
             array_push($this->roles, 'ROLE_USER');
         }
 
