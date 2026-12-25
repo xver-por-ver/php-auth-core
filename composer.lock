@@ -3646,16 +3646,16 @@
         },
         {
             "name": "xver/php-app-core",
-            "version": "2.0.11",
+            "version": "2.0.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/xver-por-ver/php-app-core.git",
-                "reference": "2d2b71fcbe3f81c72047bc239a3d4f92a0a2c11f"
+                "reference": "8ef2f22d6d41b4e2c480b1c61188a1ef0bc32807"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/xver-por-ver/php-app-core/zipball/2d2b71fcbe3f81c72047bc239a3d4f92a0a2c11f",
-                "reference": "2d2b71fcbe3f81c72047bc239a3d4f92a0a2c11f",
+                "url": "https://api.github.com/repos/xver-por-ver/php-app-core/zipball/8ef2f22d6d41b4e2c480b1c61188a1ef0bc32807",
+                "reference": "8ef2f22d6d41b4e2c480b1c61188a1ef0bc32807",
                 "shasum": ""
             },
             "require": {
@@ -3684,10 +3684,10 @@
             "description": "Provides a PHP skeleton for developing new apps",
             "support": {
                 "issues": "https://github.com/xver-por-ver/php-app-core/issues",
-                "source": "https://github.com/xver-por-ver/php-app-core/tree/2.0.11"
+                "source": "https://github.com/xver-por-ver/php-app-core/tree/2.0.12"
             },
-            "time": "2026-12-18T20:24:50+00:00",
-            "published-time": "2026-12-18T20:32:54+00:00"
+            "time": "2026-12-25T13:40:20+00:00",
+            "published-time": "2026-12-25T13:41:01+00:00"
         }
     ],
     "packages-dev": [
